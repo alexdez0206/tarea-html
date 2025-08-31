@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarea usando HTML</title>
+  <style>
+    /* Estilo general */
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Encabezado */
+    header {
+      background: linear-gradient(135deg, #4CAF50, #2e7d32);
+      color: white;
+      padding: 25px;
+      text-align: center;
+      border-bottom-left-radius: 20px;
+      border-bottom-right-radius: 20px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    /* Menú índice */
+    nav {
+      background: white;
+      margin: 20px auto;
+      padding: 15px;
+      max-width: 900px;
+      border-radius: 12px;
+      box-shadow: 0px 3px 8px rgba(0,0,0,0.15);
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    nav li {
+      background: #4CAF50;
+      padding: 10px 18px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    nav li:hover {
+      background: #388e3c;
+      transform: scale(1.05);
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Contenido principal */
+    main {
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+    }
+
+    main h2 {
+      color: #4CAF50;
+      margin-top: 30px;
+      border-left: 6px solid #4CAF50;
+      padding-left: 10px;
+    }
+
+    main h3 {
+      color: #388e3c;
+      margin-top: 20px;
+    }
+
+    p {
+      text-align: justify;
+    }
+
+    /* Imagen */
+    img {
+      display: block;
+      margin: 20px auto;
+      max-width: 400px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+
+    img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Enlaces */
+    a {
+      color: #4CAF50;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Pie de página */
+    footer {
+      margin-top: 40px;
+      padding: 15px;
+      text-align: center;
+      background: #2e7d32;
+      color: white;
+      border-top-left-radius: 20px;
+      border-top-right-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>¡Bienvenidos!</h1>
+    <p>Aprendiendo HTML de manera sencilla</p>
+  </header>
+
+  <!-- Menú índice -->
+  <nav>
+    <ul>
+      <li><a href="#html">¿Qué es HTML?</a></li>
+      <li><a href="#funciona">¿Cómo funciona?</a></li>
+      <li><a href="#marcado">Lenguaje de marcado</a></li>
+      <li><a href="#etiquetas">Etiquetas y elementos</a></li>
+      <li><a href="#estructura">Estructura del documento</a></li>
+      <li><a href="#navegadores">Contenido y navegadores</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2 id="html">¿Qué es HTML?</h2>
+    <p>
+      HTML, siglas de <b>HyperText Markup Language</b> (Lenguaje de Marcado de Hipertexto), 
+      es el lenguaje fundamental y estándar utilizado para crear y estructurar el contenido de las páginas web. 
+      Se basa en el uso de etiquetas y elementos que definen cómo se muestra la información, como encabezados, párrafos, imágenes y enlaces, 
+      permitiendo a los navegadores web organizar y presentar el contenido al usuario.
+    </p>
+
+    <h2 id="funciona">¿Cómo funciona?</h2>
+
+    <h3 id="marcado">Lenguaje de Marcado:</h3>
+    <p>
+      HTML no es un lenguaje de programación, sino un lenguaje de marcado que utiliza etiquetas para definir la estructura 
+      y el contenido de un documento.
+    </p>
+
+    <h3 id="etiquetas">Etiquetas y Elementos:</h3>
+    <p>
+      Las etiquetas son comandos (como <code>&lt;p&gt;</code> para párrafo o <code>&lt;img&gt;</code> para imagen) 
+      que indican al navegador cómo interpretar el texto y otros elementos.
+    </p>
+
+    <h3 id="estructura">Estructura del Documento:</h3>
+    <p>
+      Un documento HTML típico contiene un encabezado (<code>&lt;head&gt;</code>) y un cuerpo (<code>&lt;body&gt;</code>) 
+      donde se encuentra la información visible, todo dentro de la etiqueta raíz <code>&lt;html&gt;</code>.
+    </p>
+
+    <h3 id="navegadores">Contenido y Navegadores:</h3>
+    <p>
+      Las etiquetas no se ven en la pantalla; son instrucciones para el navegador, que las utiliza para dar formato al contenido, 
+      como crear un párrafo o mostrar una imagen.
+    </p>
+
+    <h2>Imagen de ejemplo</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp-_6xsw-5CJo5zcpjBF8rsgCwwLD5Gl1PEQ&s" alt="Imagen de ejemplo">
+
+    <h2>Enlaces útiles</h2>
+    <p>
+      Visita <a href="http://developer.mozilla.org/es/docs/Web/HTML" target="_blank">MDN</a> 
+      para aprender más cosas interesantes.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Página Web | Creada en HTML con estilo</p>
+  </footer>
+</body>
+</html>
